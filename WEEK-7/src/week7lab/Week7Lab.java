@@ -3,8 +3,8 @@ package week7lab;
 public class Week7Lab {
 
     public static void main(String[] args) {
-        Customer c1 = new Customer("Kaan", "05555555555", "Talas Bulvari", "Talas", "Kayseri");
-        Customer c2 = new Customer("Betul", "05555555555", "Cumhuriyet Meydani", "Melikgazi", "Kayseri");
+        Customer c1 = new Customer("AhmetCan", "05555555555", "Talas Bulvari", "Talas", "Kayseri");
+        Customer c2 = new Customer("Mehmet", "05555555555", "Cumhuriyet Meydani", "Melikgazi", "Kayseri");
         
         MenuItem m1 = new MenuItem("Hamburger", 150, 1);
         MenuItem m2 = new MenuItem("Pizza", 250, 1);
